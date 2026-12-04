@@ -1,0 +1,6 @@
+{
+  "theme": {
+    "postHook": "__HOME__/.config/caelestia/hooks/gtk-mode.sh",
+    "enableChromium": false
+  }
+}

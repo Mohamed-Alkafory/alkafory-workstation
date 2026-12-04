@@ -1,0 +1,27 @@
+--- /home/alkafory/.local/state/backups/20261129-173217-kblayout-labels/StatusIcons.qml	2026-11-23 14:17:48.000000000 +0200
++++ /etc/xdg/quickshell/caelestia/modules/bar/components/StatusIcons.qml	2026-11-29 17:32:17.775390667 +0200
+@@ -17,6 +17,12 @@
+ 
+     readonly property int spacing: Tokens.spacing.medium / 2
+ 
++    // Friendly labels for the bar keyboard-layout indicator
++    readonly property var kbLayoutLabels: ({
++        us: "En",
++        ara: "ar"
++    })
++
+     // Index of the first/last entry that isn't collapsed, for edge margin gating
+     readonly property int firstPresent: {
+         const values = model.values;
+@@ -110,9 +116,9 @@
+                     delegate: EntryWrapper {
+                         StyledText {
+                             animate: true
+-                            text: Hypr.kbLayout
++                            text: root.kbLayoutLabels[Hypr.kbLayout] ?? Hypr.kbLayout
+                             color: root.colour
+-                            font: Tokens.font.mono.medium
++                            font: Tokens.font.mono.builders.medium.family("CaskaydiaCove Nerd Font Mono").weight(Font.DemiBold).letterSpacing(0.5).build()
+                         }
+                     }
+                 }

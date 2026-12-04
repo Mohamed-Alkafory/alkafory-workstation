@@ -1,0 +1,13 @@
+# Generated/runtime files
+config/hypr/scheme/current.lua
+config/hypr/scheme/current.conf
+config/caelestia/monitors/
+config/caelestia/backups/
+config/caelestia/cli.json.local
+
+# Local backups and editor droppings
+*.bak
+*.bak-*
+*.swp
+*~
+.DS_Store
